@@ -1,0 +1,8 @@
+*.o
+mydb
+database.db
+*.db
+*.log
+build/
+.vscode/
+.idea/

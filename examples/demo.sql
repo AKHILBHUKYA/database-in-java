@@ -1,0 +1,10 @@
+CREATE TABLE users (id INT, name TEXT);
+INSERT INTO users VALUES (1, 'Akhil');
+INSERT INTO users VALUES (2, 'Ravi');
+INSERT INTO users VALUES (3, 'Kiran');
+SELECT * FROM users;
+SELECT * FROM users WHERE id = 2;
+UPDATE users SET name = 'Rahul' WHERE id = 2;
+SELECT * FROM users;
+DELETE FROM users WHERE id = 3;
+SELECT * FROM users;
